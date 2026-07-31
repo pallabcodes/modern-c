@@ -1,0 +1,8 @@
+topic: integer_types
+module: 01_types
+prerequisites:
+  - basic_types
+related:
+  - floating_point
+used_by:
+  - expressions

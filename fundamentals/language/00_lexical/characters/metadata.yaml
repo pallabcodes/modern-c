@@ -1,0 +1,10 @@
+topic: characters
+module: 00_lexical
+prerequisites: []
+related:
+  - tokens
+  - literals
+used_by:
+  - lexer
+  - parser
+  - utf8_scanner

@@ -1,0 +1,10 @@
+topic: complex_numbers
+module: 01_types
+prerequisites:
+  - basic_types
+  - floating_point
+related:
+  - floating_point
+used_by:
+  - signal_processing
+  - fast_fourier_transform

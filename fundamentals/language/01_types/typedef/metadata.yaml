@@ -1,0 +1,8 @@
+topic: typedef
+module: 01_types
+prerequisites:
+  - basic_types
+related:
+  - declarations
+used_by:
+  - headers

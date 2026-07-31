@@ -1,0 +1,8 @@
+topic: qualifiers
+module: 01_types
+prerequisites:
+  - basic_types
+related:
+  - pointers
+used_by:
+  - declarations

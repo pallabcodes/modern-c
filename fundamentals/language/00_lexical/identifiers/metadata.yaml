@@ -1,0 +1,9 @@
+topic: identifiers
+module: 00_lexical
+prerequisites:
+  - tokens
+related:
+  - keywords
+used_by:
+  - declarations
+  - symbol_table

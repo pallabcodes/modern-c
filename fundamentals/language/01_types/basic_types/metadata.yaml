@@ -1,0 +1,10 @@
+topic: basic_types
+module: 01_types
+prerequisites:
+  - 00_lexical
+related:
+  - integer_types
+  - floating_point
+used_by:
+  - declarations
+  - expressions

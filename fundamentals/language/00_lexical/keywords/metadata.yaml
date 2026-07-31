@@ -1,0 +1,8 @@
+topic: keywords
+module: 00_lexical
+prerequisites:
+  - tokens
+related:
+  - identifiers
+used_by:
+  - parser

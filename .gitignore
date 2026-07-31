@@ -1,0 +1,51 @@
+# Build artifacts & CMake build directories
+build/
+bin/
+out/
+target/
+.cache/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+CMakeSubsets/
+compile_commands.json
+
+# Compiled object files, static libraries & dynamic libraries
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# C/C++ Binary executables (in root build/src)
+modern_c_tests
+modern_c_cli
+example_why_alignment
+example_why_padding
+fundamental_bytes
+fundamental_aliasing
+
+# Experiment binary executables
+bytes_exp*
+bits_exp*
+struct_exp*
+mod*
+lexical_*
+types_*
+
+# IDE & Editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+
+# OS generated files
+.DS_Store
+Thumbs.db

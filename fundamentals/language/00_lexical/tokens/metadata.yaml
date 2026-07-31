@@ -1,0 +1,10 @@
+topic: tokens
+module: 00_lexical
+prerequisites:
+  - characters
+related:
+  - keywords
+  - identifiers
+used_by:
+  - lexer
+  - preprocessor
